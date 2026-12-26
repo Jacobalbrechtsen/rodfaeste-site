@@ -54,7 +54,7 @@
     // "adressen er ugyldig" i Safari). Bekræftelsen sker i baggrunden:
     // serveren registrerer linket, uanset hvor den bagefter vil sende os hen.
     var faerdig = function () {
-      visOk('Gå tilbage til Rodfæste på din telefon og log ind.<br><br>Kan du ikke logge ind, så åbn linket fra mailen igen, eller <a href="/support.html">kontakt support</a>.');
+      visOk('Gå tilbage til Rodfæste på din telefon, så kommer du ind af dig selv. Er appen lukket, så log ind.<br><br>Kan du ikke logge ind, så åbn linket fra mailen igen, eller <a href="/support.html">kontakt support</a>.');
     };
     fetch(url, { mode: 'no-cors' }).then(faerdig, faerdig);
     return;
@@ -62,7 +62,7 @@
 
   // På telefonen åbner linket appen. Sker det ikke, skifter teksten efter 3 sek.
   if (erOprettelse) setTimeout(function () {
-    visOk('Åbn Rodfæste og log ind.<br><br>Kan du ikke logge ind, så åbn linket fra mailen igen, eller <a href="/support.html">kontakt support</a>.');
+    visOk('Åbn Rodfæste, så kommer du ind af dig selv. Er appen lukket, så log ind.<br><br>Kan du ikke logge ind, så åbn linket fra mailen igen, eller <a href="/support.html">kontakt support</a>.');
   }, 3000);
   window.location.replace(url);
 })();
